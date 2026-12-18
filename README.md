@@ -206,7 +206,7 @@ Physical-reasoning benchmarks released with V-JEPA 2.
 - **[Meta AI's I-JEPA, Explained](https://encord.com/blog/i-jepa-explained/)** (Encord, 2023).
 - **[A Guided Tour of the Joint-Embedding Predictive Architecture](https://patricknicolas.substack.com/p/a-guided-tour-of-the-joint-embedding)** (Patrick Nicolas, 2026).
 - **[Yann LeCun's new venture is a contrarian bet against large language models](https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/)** (MIT Technology Review, 2026).
-
+- **[What Is JEPA? A Visual Guide for Beginners](https://jepa.click)** (JEPA.click, 2026). A beginner-friendly visual explainer covering the context encoder, target encoder, and predictor, with interactive diagrams.
 
 ## Contributing
 
