@@ -163,6 +163,7 @@ The canonical JEPA line from Meta FAIR.
 - **[Transformers: I-JEPA](https://huggingface.co/docs/transformers/en/model_doc/ijepa)** and **[Transformers: V-JEPA 2](https://huggingface.co/docs/transformers/en/model_doc/vjepa2)**. Hugging Face integrations with `AutoModel` support.
 - **[keon/jepa](https://github.com/keon/jepa)**. A community PyTorch reimplementation useful for learning the I-JEPA objective.
 - **[AbdelStark/ProvableWorldModel](https://github.com/AbdelStark/ProvableWorldModel)**. A commit-and-audit proof system for deterministic, quantized inference of a JEPA-style world model (LeWorldModel), enabling verifiable AI inference with zero-knowledge proofs. [website](https://abdelstark.github.io/ProvableWorldModel/)
+- **[sergiikh/tiny-ijepa](https://github.com/sergiikh/tiny-ijepa)**. A from-scratch I-JEPA (~3M parameters) in one file, trained on CIFAR-10 on a free Colab GPU, with linear-probe and k-NN evaluation and ablations of encoder width, number of target blocks, and EMA rate.
 
 ## Datasets
 
